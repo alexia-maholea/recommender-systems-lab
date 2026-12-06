@@ -32,9 +32,9 @@ Script: `recombee_interactions.py` (rulare: `pip install -r requirements.txt`, t
 ### Utilizatori și interacțiuni
 
 - 20 de utilizatori sintetici (`user_001` … `user_020`) + utilizatorul demonstrativ `demo_user`.
-- Fiecărui utilizator i se atribuie un gen preferat; 70% din cele 10 vizualizări ale sale sunt din acel gen, restul aleatorii din catalog (astfel interacțiunile au un tipar real).
+- Fiecărui utilizator i se atribuie un gen preferat; 70% din cele 10 vizualizări ale sale sunt din acel gen, restul aleatorii din catalog
 - `demo_user` a vizualizat toate cele 11 filme regizate de Christopher Nolan.
-- Item ID-urile sunt reconstruite ca `movie_<index>`, identic cu Lab 3, deci toate perechile (`userId`, `itemId`) sunt valide.
+- Item ID-urile sunt reconstruite ca `movie_<index>`, identic cu Lab 3
 - **211 interacțiuni `AddDetailView`** trimise prin `Batch` (loturi de câte 100), cu `cascade_create=True` pentru crearea automată a utilizatorilor: `211/211 interactiuni AddDetailView trimise cu succes!`
 
 ### Exemple de recomandări (`RecommendItemsToUser`, `return_properties=True`)
@@ -60,5 +60,3 @@ Script: `recombee_interactions.py` (rulare: `pip install -r requirements.txt`, t
 | 5 | movie_5232 | A Very Harold & Kumar 3D Christmas (2011) | Todd Strauss-Schulson | Adventure | 6.2 |
 
 Recomandările reflectă istoricul: `user_001` primește exclusiv filme Adventure, iar `demo_user` primește în principal filme de acțiune. Deoarece există puține interacțiuni, Recombee se bazează mult pe similaritatea de conținut (proprietăți text), de aceea apar regizori cu prenumele „Christopher”.
-
-Utilizatorii și interacțiunile DetailView au fost verificate în Recombee Admin UI (secțiunile **Users** și **Interactions**).
